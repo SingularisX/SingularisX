@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.webp">
-  <img src="assets/banner.webp" alt="Sutirtha Halder. Drones that find people after a disaster. Embedded systems, UAV autonomy, VLSI. A 3D scene of two drones over a flooded valley at dusk, one of them marking people on rooftops." width="100%">
+  <img src="assets/banner.webp" alt="Sutirtha Halder. UAV Engineer, VLSI Design Enthusiast. Computer Vision, Embedded Systems. ECE ’27 at IEM Kolkata, University Rank 2 (ECE). Samsung Fellowship, ISWDP Cohort 9 (IISc). Hiroshima Univ. Immersion ’26. A 3D scene of two drones over a flooded valley at dusk, one of them marking people on rooftops." width="100%">
 </picture>
 
 I'm an electronics and communication engineering student at the Institute of Engineering & Management, Kolkata. I build search-and-rescue drones and study memory circuits.
