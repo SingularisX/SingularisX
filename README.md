@@ -1,15 +1,24 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/header-dark-still.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/header-light-still.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Sutirtha Halder. Drones that find people and bring them help, without internet." width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.webp">
+  <img src="assets/banner.webp" alt="Sutirtha Halder. Drones that find people after a disaster. Embedded systems, UAV autonomy, VLSI. A 3D scene of two drones over a flooded valley at dusk, one of them marking people on rooftops." width="100%">
 </picture>
 
-I build search-and-rescue drones, from the airframe to the software that flies them. After a flood the phone network is often down, so the detection and the mission planning run on the aircraft itself.
+I'm an electronics and communication engineering student at the Institute of Engineering & Management, Kolkata. I build search-and-rescue drones and study memory circuits.
 
-I lead Team JATAU, with [ZG0D-FF](https://github.com/ZG0D-FF) as co-lead. We are entering the NIDAR 2026-27 RescueSwarm challenge: two drones, ten hectares, up to ten survivors, thirty minutes.
+I lead Team JATAU, with [ZG0D-FF](https://github.com/ZG0D-FF) as co-lead. Our two-drone rescue system was shortlisted in Round 1 of NIDAR, the national drone challenge run by MeitY with Drone Federation India. After a flood the phone network is often down, so the detection and the mission planning run on the aircraft itself.
 
-### What I am working on
+### How our drones search
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/search-still.webp">
+  <img src="assets/search.webp" alt="3D animation of a simulated search. Each column is a patch of ground and its height is the chance that someone is still there. Columns sink as the drones search them and rise around each person found. The run ends with six people found and six kits delivered in 11.2 minutes." width="100%">
+</picture>
+
+Each column is a patch of ground, and its height is the chance that someone is still there. A patch sinks once a camera has seen it. When a drone finds a person, the unsearched patches nearby rise, because flood survivors tend to gather on the same roofs and high ground.
+
+The drones fly fixed lanes so that no patch is missed. After a find, a wolf pack search picks a detour through the raised patches, and then the drone goes back to its lanes. This is a recorded simulation of our mission controller. It found all six people and delivered six kits in 11.2 minutes.
+
+### Current work
 
 | Project | What it does | Status |
 |---|---|---|
@@ -20,15 +29,28 @@ I lead Team JATAU, with [ZG0D-FF](https://github.com/ZG0D-FF) as co-lead. We are
 
 The source is private while we compete. Ask me if you would like to see it.
 
-### A simulated mission
+### Research
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/mission-static.svg">
-  <img src="assets/mission.svg" alt="Animation of a simulated mission: a scout drone sweeps the area while a delivery drone flies relief kits to six survivors in 11.2 minutes" width="100%">
-</picture>
+- DRAM sense-amplifier circuits in Cadence Virtuoso. Research internship at IEM Kolkata under Dr. Subhajit Das, 2025. I studied how read margin trades against switching speed.
+- "Artificial Intelligence (AI)-Based Medical Recommendation System Using Several Classifier Models", with S. Saha, S. Ghosh, S. Dey, S. Chatterjee and D. Ghosh. Accepted at UEMGREEN 2025, the 6th International Conference on Green Computing.
+- International research immersion at Hiroshima University, Japan, June 2026.
 
-The paths come from our mission controller. In this run it located six survivors and delivered six kits in 11.2 minutes.
+### Recognition
 
-### Tools I use
+- Finalist, Techathon 3.0, West Bengal State Council of Science and Technology
+- Second in the B.Tech ECE third-year exams, 2025-26, IEM Newtown
+- First place, technical poster presentation, IEM Kolkata
+- Core committee member, IEEE Signal Processing Society, IEM Newtown chapter
 
-Python, PyTorch, Ultralytics YOLO, NCNN, OpenCV, ArduPilot, MAVLink, Raspberry Pi, ESP32, Webots, MATLAB, Blender
+### Tools
+
+| Area | What I use |
+|---|---|
+| Flight | ArduPilot, Pixhawk, Mission Planner, MAVLink |
+| Vision | PyTorch, Ultralytics YOLO, NCNN, OpenCV |
+| Hardware | Raspberry Pi, ESP32, Arduino, UART, I2C, SPI |
+| Circuits | Cadence Virtuoso, Verilog, Xilinx ISE |
+| Languages | Python, C |
+| Simulation and 3D | Webots, MATLAB, Blender |
+
+You can reach me on [LinkedIn](https://www.linkedin.com/in/sutirtha-halder).
