@@ -38,9 +38,8 @@ The source is private while we compete. Ask me if you would like to see it.
 ### Recognition
 
 - Finalist, Techathon 3.0, West Bengal State Council of Science and Technology
-- Second in the B.Tech ECE third-year exams, 2025-26, IEM Newtown
+- Second in the B.Tech ECE third-year final semester exam, 2025-26, IEM Newtown
 - First place, technical poster presentation, IEM Kolkata
-- Core committee member, IEEE Signal Processing Society, IEM Newtown chapter
 
 ### Tools
 
