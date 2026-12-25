@@ -12,7 +12,7 @@
 
 
 I'm an Electronics and Communication Engineering undergraduate learning to build intelligent autonomous systems across the stack: the algorithms that let a drone see and decide, the hardware it flies on, and the circuits that make edge intelligence efficient.
-**[See the drone project](https://github.com/SingularisX/jatau-showcase)** or find me on [LinkedIn](https://www.linkedin.com/in/sutirtha-halder).
+**[See the drone project](https://github.com/SingularisX/JATAU-Showcase)** or find me on [LinkedIn](https://www.linkedin.com/in/sutirtha-halder).
 
 ## Main project: Autonomous Drone-Based Disaster Response System
 
@@ -29,11 +29,11 @@ After a flood the phone network is often down, so our drones work without it. Th
 
 We prove this first in a simulated flooded village, flying the same detection and mission code that we run on our Raspberry Pi hardware.
 
-| 57 seconds | 35 cm | 23 of 26 kits |
+| 19 of 25 people | 47 cm | 13 of 14 kits |
 |:---:|:---:|:---:|
-| typical wait from first sighting to relief kit | typical error in a person's position | landed within 1 metre of the person |
+| found and geotagged | median position error, best geotag per person | landed within 2 metres of the person |
 
-Results from two full 30-minute simulated missions; the wait and position figures are from the better one. Each mission located 15 of the 25 people in the village. Real flights come next. [See how it works](https://github.com/SingularisX/jatau-showcase).
+Results from our best simulated mission, a run of just under 30 minutes on 17 October 2026. The simulated drone carried 25 kits, while the rack we designed holds ten. Real flights come next. [See the flight map and full results](https://github.com/SingularisX/JATAU-Showcase).
 
 **Finding people from the air.** Our detection software already runs on a Raspberry Pi 4B.
 
