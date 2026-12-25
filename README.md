@@ -14,18 +14,24 @@
 I'm an Electronics and Communication Engineering undergraduate learning to build intelligent autonomous systems across the stack: the algorithms that let a drone see and decide, the hardware it flies on, and the circuits that make edge intelligence efficient.
 **[See the project](https://github.com/SingularisX/Jatau-Rescueswarm)** or find me on [LinkedIn](https://www.linkedin.com/in/sutirtha-halder).
 
-### One simulated mission, kit by kit
+### From first sighting to relief kit
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/mission-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/mission-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/mission-dark.svg">
-  <img src="assets/mission-light.svg" alt="Timeline of one 30 minute simulated mission. Fourteen lines, one per relief kit, each running from the first sighting of a person to the moment the kit was dropped. Eleven kits landed within 1 metre of the person and three landed further away." width="100%">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/rescue-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/rescue-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/rescue-dark.svg">
+  <img src="assets/rescue-light.svg" alt="Animated drawing of a flooded street with people waving from rooftops. A small scout drone spots each person and shares the position. A larger delivery drone follows and drops an orange relief kit beside them." width="100%">
 </picture>
 
-Each line is one person, from the first time a drone saw them to the kit being dropped. The drones located 15 of the 25 people hidden in the simulated village and dropped 14 kits. Ten people were never found.
+After a flood the phone network is often down, so our drones work without it. They find people, share positions and plan every delivery on board, over their own radio link. One operator presses Start, and nobody steers.
 
-This was a simulation. We have not flown the mission with real drones yet.
+We prove this first in a simulated flooded village, flying the same detection and mission code that we run on our Raspberry Pi hardware.
+
+| 57 seconds | 35 cm | 23 of 26 kits |
+|:---:|:---:|:---:|
+| typical wait from first sighting to relief kit | typical error in a person's position | landed within 1 metre of the person |
+
+Results from two full 30-minute simulated missions; the wait and position figures are from the better one. Each mission located 15 of the 25 people in the village. Real flights come next. [See how it works](https://github.com/SingularisX/jatau-showcase).
 
 ### Current work
 
