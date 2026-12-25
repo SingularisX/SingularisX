@@ -12,9 +12,11 @@
 
 
 I'm an Electronics and Communication Engineering undergraduate learning to build intelligent autonomous systems across the stack: the algorithms that let a drone see and decide, the hardware it flies on, and the circuits that make edge intelligence efficient.
-**[See the project](https://github.com/SingularisX/jatau-showcase)** or find me on [LinkedIn](https://www.linkedin.com/in/sutirtha-halder).
+**[See the drone project](https://github.com/SingularisX/jatau-showcase)** or find me on [LinkedIn](https://www.linkedin.com/in/sutirtha-halder).
 
-### From first sighting to relief kit
+## Main project: rescue drones
+
+**From first sighting to relief kit.** In progress since April 2026.
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/rescue-phone-dark.svg">
@@ -33,27 +35,44 @@ We prove this first in a simulated flooded village, flying the same detection an
 
 Results from two full 30-minute simulated missions; the wait and position figures are from the better one. Each mission located 15 of the 25 people in the village. Real flights come next. [See how it works](https://github.com/SingularisX/jatau-showcase).
 
-### Current work
-
-**Finding people from the air.** Our detection software already runs on a Raspberry Pi 4B. It is built to work on the aircraft itself, because the phone network is often down after a flood. Flight tests are next.
+**Finding people from the air.** Our detection software already runs on a Raspberry Pi 4B. Flight tests are next.
 
 **Two drones, one mission.** The scout searches and shares each find. The delivery drone picks the order that keeps people's total waiting time shortest.
 
 **Aircraft and kit rack.** The rack holds ten kits and is designed in CAD. The first 3D print is next.
 
-**Memory circuits.** In a 2025 research internship at IEM Kolkata under Dr. Subhajit Das, I worked on DRAM sense-amplifier circuits in Cadence Virtuoso and studied how read margin trades against switching speed.
+The project was shortlisted in Round 1 of NIDAR, the national drone challenge run by MeitY with Drone Federation India. Its source is private while we compete. Ask me if you would like to see it.
 
-The drone project was shortlisted in Round 1 of NIDAR, the national drone challenge run by MeitY with Drone Federation India. Its source is private while we compete. Ask me if you would like to see it.
+## Chip design: DRAM sense amplifiers
 
-### Research and recognition
+**Research internship, IEM Kolkata, June 2025.** Supervised by Dr. Subhajit Das.
 
-- "Artificial Intelligence (AI)-Based Medical Recommendation System Using Several Classifier Models", with S. Saha, S. Ghosh, S. Dey, S. Chatterjee and D. Ghosh. Accepted at UEMGREEN 2025, the 6th International Conference on Green Computing.
-- International research immersion at Hiroshima University, Japan, June 2026
-- Samsung Fellowship, ISWDP Cohort 9 (IISc)
-- Finalist, Techathon 3.0, West Bengal State Council of Science and Technology
-- Second in the B.Tech ECE third-year final semester exam, 2025-26, IEM Newtown
-- First place, technical poster presentation, IEM Kolkata
+A memory cell holds such a small charge that a circuit has to amplify it before a computer can read it as a 0 or a 1. That circuit is the sense amplifier. I designed and simulated DRAM sense amplifiers in Cadence Virtuoso, using full-custom CMOS design.
 
-### Tools
+- Studied how read margin trades against switching speed
+- Simulated the circuits at schematic level across varying process conditions
 
-ArduPilot, Pixhawk and MAVLink for flight. PyTorch, Ultralytics YOLO, NCNN and OpenCV for vision. Raspberry Pi, ESP32 and Arduino on the bench. Cadence Virtuoso, Verilog and Xilinx ISE for circuits. Webots, MATLAB and Blender for simulation and 3D. I write Python and C.
+I also design digital logic in Verilog, and synthesise and simulate it in Xilinx ISE.
+
+## Machine learning: medical recommendation system
+
+**Student project, April 2025.** A Python and scikit-learn system that predicts a disease from symptoms and suggests a treatment. I compared three models on accuracy: decision tree, support vector and k-nearest neighbours.
+
+**Paper:** S. Saha, S. Halder, S. Ghosh, S. Dey, S. Chatterjee and D. Ghosh, "Artificial Intelligence (AI)-Based Medical Recommendation System Using Several Classifier Models". Accepted at UEMGREEN 2025, the 6th International Conference on Green Computing.
+
+## Education and recognition
+
+- **B.Tech, Electronics and Communication Engineering**, IEM Newtown, Kolkata, 2023 to 2027. Second in the third-year final semester exam, 2025-26.
+- **Research immersion at Hiroshima University, Japan**, June 2026. Lectures and lab visits in machine dynamics, nanoelectronics and robotics.
+- **Samsung Fellowship**, ISWDP Cohort 9 (IISc)
+- **Finalist, Techathon 3.0**, West Bengal State Council of Science and Technology
+- **First place, technical poster presentation**, IEM Kolkata
+- **Certificates:** IoT Wireless and Cloud Computing (Yonsei University), IoT DragonBoard Bring-Up (UC San Diego), Google AI Essentials
+
+## Tools
+
+- **Drones:** ArduPilot, Pixhawk, Mission Planner, MAVLink, Webots
+- **Computer vision and machine learning:** PyTorch, Ultralytics YOLO, NCNN, OpenCV, scikit-learn
+- **Chip design:** Cadence Virtuoso, Verilog, Xilinx ISE
+- **Embedded:** Raspberry Pi, ESP32, Arduino, UART, I2C, SPI
+- **Programming and 3D:** Python, C, MATLAB, Blender
