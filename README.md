@@ -6,7 +6,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-phone-dark.webp">
   <source media="(max-width: 600px)" srcset="assets/banner-phone-light.webp">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-wide-dark.webp">
-  <img src="assets/banner-wide-light.webp" alt="Sutirtha Halder. UAV Engineer | Computer Vision & Edge AI | VLSI Design Enthusiast. A 3D render of a six-rotor delivery drone comes apart into flight control and GPS, battery and radio link, vision computer and ten relief kits, then closes again." width="100%">
+  <img src="assets/banner-wide-light.webp" alt="Sutirtha Halder. UAV Engineer | Computer Vision & Edge AI | VLSI Design Enthusiast. A 3D render of a six-rotor delivery drone comes apart into flight control and GPS, batteries, camera and LiDAR, and ten relief kits, then closes again." width="100%">
 </picture>
 
 
