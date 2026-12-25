@@ -9,7 +9,7 @@
   <img src="assets/banner-wide-light.webp" alt="Sutirtha Halder. I build search-and-rescue drones and study memory circuits. A 3D render of a six-rotor delivery drone comes apart into flight control and GPS, battery and radio link, vision computer and ten relief kits, then closes again." width="100%">
 </picture>
 
-<sub>3D render of our delivery drone design, not a photo.</sub>
+
 
 I'm an Electronics and Communication Engineering undergraduate learning to build intelligent autonomous systems across the stack: the algorithms that let a drone see and decide, the hardware it flies on, and the circuits that make edge intelligence efficient.
 **[See the project](https://github.com/SingularisX/jatau-showcase)** or find me on [LinkedIn](https://www.linkedin.com/in/sutirtha-halder).
