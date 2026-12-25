@@ -11,8 +11,7 @@
 
 <sub>3D render of our delivery drone design, not a photo.</sub>
 
-I'm an electronics and communication engineering student at the Institute of Engineering & Management, Kolkata. I lead Team JATAU, with [ZG0D-FF](https://github.com/ZG0D-FF) as co-lead. We are building two drones that work as a pair after a flood: one finds stranded people, the other brings them relief kits.
-
+I'm an Electronics and Communication Engineering undergraduate learning to build intelligent autonomous systems across the stack: the algorithms that let a drone see and decide, the hardware it flies on, and the circuits that make edge intelligence efficient.
 **[See the project](https://github.com/SingularisX/jatau-showcase)** or find me on [LinkedIn](https://www.linkedin.com/in/sutirtha-halder).
 
 ### One simulated mission, kit by kit
