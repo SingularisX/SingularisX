@@ -12,7 +12,7 @@
 
 
 I'm an Electronics and Communication Engineering undergraduate learning to build intelligent autonomous systems across the stack: the algorithms that let a drone see and decide, the hardware it flies on, and the circuits that make edge intelligence efficient.
-**[See the project](https://github.com/SingularisX/jatau-showcase)** or find me on [LinkedIn](https://www.linkedin.com/in/sutirtha-halder).
+**[See the project](https://github.com/SingularisX/Jatau-Rescueswarm)** or find me on [LinkedIn](https://www.linkedin.com/in/sutirtha-halder).
 
 ### One simulated mission, kit by kit
 
