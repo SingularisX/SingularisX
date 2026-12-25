@@ -14,7 +14,7 @@
 I'm an Electronics and Communication Engineering undergraduate learning to build intelligent autonomous systems across the stack: the algorithms that let a drone see and decide, the hardware it flies on, and the circuits that make edge intelligence efficient.
 **[See the drone project](https://github.com/SingularisX/jatau-showcase)** or find me on [LinkedIn](https://www.linkedin.com/in/sutirtha-halder).
 
-## Main project: rescue drones
+## Main project: Autonomous Drone-Based Disaster Response System
 
 **From first sighting to relief kit.** In progress since April 2026.
 
@@ -25,7 +25,7 @@ I'm an Electronics and Communication Engineering undergraduate learning to build
   <img src="assets/rescue-light.svg" alt="Animated drawing of a flooded street with people waving from rooftops. A small scout drone spots each person and shares the position. A larger delivery drone follows and drops an orange relief kit beside them." width="100%">
 </picture>
 
-After a flood the phone network is often down, so our drones work without it. They find people, share positions and plan every delivery on board, over their own radio link. One operator presses Start, and nobody steers.
+After a flood the phone network is often down, so our drones work without it. They find people, share positions and plan every delivery on board, over their own radio link. One operator commands and the drones work autonomously.
 
 We prove this first in a simulated flooded village, flying the same detection and mission code that we run on our Raspberry Pi hardware.
 
@@ -35,13 +35,13 @@ We prove this first in a simulated flooded village, flying the same detection an
 
 Results from two full 30-minute simulated missions; the wait and position figures are from the better one. Each mission located 15 of the 25 people in the village. Real flights come next. [See how it works](https://github.com/SingularisX/jatau-showcase).
 
-**Finding people from the air.** Our detection software already runs on a Raspberry Pi 4B. Flight tests are next.
+**Finding people from the air.** Our detection software already runs on a Raspberry Pi 4B.
 
 **Two drones, one mission.** The scout searches and shares each find. The delivery drone picks the order that keeps people's total waiting time shortest.
 
 **Aircraft and kit rack.** The rack holds ten kits and is designed in CAD. The first 3D print is next.
 
-The project was shortlisted in Round 1 of NIDAR, the national drone challenge run by MeitY with Drone Federation India. Its source is private while we compete. Ask me if you would like to see it.
+The project was shortlisted in Round 2 of NIDAR, the national drone challenge run by MeitY with Drone Federation India.
 
 ## Chip design: DRAM sense amplifiers
 
@@ -52,11 +52,9 @@ A memory cell holds such a small charge that a circuit has to amplify it before 
 - Studied how read margin trades against switching speed
 - Simulated the circuits at schematic level across varying process conditions
 
-I also design digital logic in Verilog, and synthesise and simulate it in Xilinx ISE.
-
 ## Machine learning: medical recommendation system
 
-**Student project, April 2025.** A Python and scikit-learn system that predicts a disease from symptoms and suggests a treatment. I compared three models on accuracy: decision tree, support vector and k-nearest neighbours.
+**Student project, April 2025.** A Python and scikit-learn system that predicts a disease from symptoms and suggests a treatment. I compared the models on accuracy: decision tree, support vector and k-nearest neighbours.
 
 **Paper:** S. Saha, S. Halder, S. Ghosh, S. Dey, S. Chatterjee and D. Ghosh, "Artificial Intelligence (AI)-Based Medical Recommendation System Using Several Classifier Models". Accepted at UEMGREEN 2025, the 6th International Conference on Green Computing.
 
